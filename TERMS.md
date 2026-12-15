@@ -4,7 +4,7 @@ Published by net-success for Windows x64. Please read these terms before install
 
 ## Permission and support
 
-You may install and use Broadcast Master free of charge for personal and professional work, including paid productions. You may make backup copies. You retain your rights in your media. Contributions at https://buymeacoffee.com/mailpj are voluntary. They unlock no features and do not purchase support, updates or a warranty.
+You may install and use Broadcast Master free of charge for personal and professional work, including paid productions. You may make backup copies. You retain your rights in your media. Contributions at https://ko-fi.com/netsuccess are voluntary. They unlock no features and do not purchase support, updates or a warranty.
 
 The respective owners retain all rights in the software. This licence does not grant permission to redistribute proprietary components or embedded proprietary SDK material. Share the official release link instead. Mandatory legal rights and separate third-party permissions remain unaffected.
 

@@ -4,7 +4,7 @@
 
 Finish a stereo mix or a pair of mono tracks, compare the result at matched loudness and check the exported WAV. Audio stays on your computer. No subscription or account is required.
 
-[Review the private release draft](https://github.com/net-success/BroadcastMaster/releases) · [Read the terms](TERMS.md) · [Buy me a coffee](https://buymeacoffee.com/mailpj)
+[Review the private release draft](https://github.com/net-success/BroadcastMaster/releases) · [Read the terms](TERMS.md) · [Support on Ko-fi](https://ko-fi.com/netsuccess)
 
 ![Broadcast Master showing a four-second synthetic test signal and measured loudness before and after mastering](Studio.png)
 
@@ -12,7 +12,9 @@ Finish a stereo mix or a pair of mono tracks, compare the result at matched loud
 
 ## Choose your workflow
 
-The private review installer includes the Windows app and VST3. Select either or both. The AudioSuite screenshots show the separate local test build. That component is planned for the three-component edition and is not included in this download.
+Choose **App-VST3-AAX-UNSIGNED** for all three components, or **App-VST3** for the edition without AudioSuite. Run only one installer. Select the components you need during setup.
+
+If you already have 0.13.0 installed, uninstall it before switching editions or installing this repackaged build. Your presets are preserved.
 
 | Component | Workflow |
 | --- | --- |
@@ -39,6 +41,6 @@ This preview has no broadcaster certification. True-peak measurements can differ
 
 ## Support the project
 
-If Broadcast Master saves you time in the edit suite, you can [buy me a coffee](https://buymeacoffee.com/mailpj). Contributions are optional. All features are free, including for professional use.
+If Broadcast Master saves you time in the edit suite, you can [support the project on Ko-fi](https://ko-fi.com/netsuccess). Contributions are optional. All features are free, including for professional use.
 
 
