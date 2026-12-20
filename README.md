@@ -10,7 +10,7 @@ The portable app, VST3 plug-in and experimental unsigned AAX AudioSuite plug-in 
 
 Finish a stereo mix or a pair of mono tracks, compare the result at matched loudness and check the exported WAV. Audio stays on your computer. No subscription or account is required.
 
-[Review the private release draft](https://github.com/net-success/BroadcastMaster/releases) · [Read the terms](TERMS.md) · [Support on Ko-fi](https://ko-fi.com/netsuccess)
+[Download the Windows beta](https://github.com/net-success/BroadcastMaster/releases/tag/v0.13.0-beta.1) · [Read the terms](TERMS.md) · [Support on Ko-fi](https://ko-fi.com/netsuccess)
 
 ![Broadcast Master showing a four-second synthetic test signal and measured loudness before and after mastering](Studio.png)
 
