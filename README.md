@@ -12,7 +12,7 @@ Finish a stereo mix or a pair of mono tracks, compare the result at matched loud
 
 ## Choose your workflow
 
-The **Portable** ZIP includes the app, FFmpeg and FFprobe. The **VST3** ZIP contains the plug-in folder for your editor. The unsigned AAX ZIP is currently for local testing only.
+The **Portable** ZIP includes the app, FFmpeg and FFprobe. The **VST3** ZIP contains the plug-in folder for your editor. The **AAX-UNSIGNED** ZIP contains the experimental AudioSuite plug-in for private testing in Media Composer 2025.12. Do not redistribute.
 
 Right-click a ZIP and choose **Extract All**. Read the [folder and migration guide](HOWTO.md) before replacing any existing plug-in.
 
