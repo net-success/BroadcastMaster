@@ -1,6 +1,6 @@
 # Broadcast Master Suite - Preview terms and liability
 
-Published by net-success for Windows x64. Please read these terms before installation. They apply to the proprietary components you choose. Close editing and audio applications before setup.
+Published by net-success for Windows x64. Please read these terms before use. They apply to the proprietary components you choose. Close editing and audio applications before setup.
 
 ## Permission and support
 
@@ -20,7 +20,7 @@ Meters, presets and QC reports assist your review. Measurement implementations, 
 
 ## Host compatibility and experimental AudioSuite
 
-Operating systems, drivers, host updates and third-party plug-ins can affect scanning, stability, latency, automation, recall and rendering. Test compatibility before changing an active project. An unsigned installer may be blocked by local policy.
+Operating systems, drivers, host updates and third-party plug-ins can affect scanning, stability, latency, automation, recall and rendering. Test compatibility before changing an active project. Unsigned applications and plug-ins may be blocked by local policy.
 
 Where supplied, the experimental unsigned AAX component targets Media Composer 2025.12 on Windows x64. The host may reject it. Pro Tools is unsupported. No Avid approval, certification or endorsement is claimed. Verify both channels after rendering. The first dual-mono capture pass is not the finished master.
 
@@ -28,7 +28,7 @@ Use embedded Avid software only within this plug-in. Do not redistribute, revers
 
 ## Separate software and licences
 
-The Windows app installs FFmpeg and FFprobe as independent programs under GNU GPL version 3. Their rights to use, copy, modify and redistribute remain unaffected by the proprietary restrictions above. See FFmpeg-GPLv3.txt and FFmpeg-Build.txt. Other components remain subject to their own licences. You are responsible for obtaining the rights needed to process and distribute your media.
+The Windows app includes FFmpeg and FFprobe as independent programs under GNU GPL version 3. Their rights to use, copy, modify and redistribute remain unaffected by the proprietary restrictions above. See FFmpeg-GPLv3.txt and FFmpeg-Build.txt. Other components remain subject to their own licences. You are responsible for obtaining the rights needed to process and distribute your media.
 
 ## Warranty and liability
 
