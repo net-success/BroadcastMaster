@@ -1,6 +1,12 @@
 # Broadcast Master
 
-**Audio mastering for television and documentary editors on Windows.**
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4) ![Architecture x64](https://img.shields.io/badge/Architecture-x64-0969DA) ![Freeware](https://img.shields.io/badge/Freeware-Free-238636) ![Version 0.13.0 Beta](https://img.shields.io/badge/Version-0.13.0%20Beta-D97706)
+
+**Windows 10 (22H2) or Windows 11 · x64 only**
+
+The portable app, VST3 plug-in and experimental unsigned AAX AudioSuite plug-in are Windows builds. macOS is currently unsupported.
+
+**Audio mastering for television and documentary editors.**
 
 Finish a stereo mix or a pair of mono tracks, compare the result at matched loudness and check the exported WAV. Audio stays on your computer. No subscription or account is required.
 
